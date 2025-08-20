@@ -1,0 +1,160 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+node_modules/
+**/node_modules/
+/node_modules/
+**/.vercel/
+/.pnp
+.pnp.js
+jspm_packages/
+
+# Testing
+/coverage
+coverage/
+.nyc_output
+.jest
+cypress/videos
+cypress/screenshots
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Production builds
+/build
+/dist
+/out
+.next
+.nuxt
+storybook-static
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Cache directories
+.npm
+.yarn-integrity
+.cache
+.parcel-cache
+.eslintcache
+.stylelintcache
+.prettiercache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.turbo
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional files
+.node_repl_history
+*.tgz
+
+# Framework specific
+.gatsby/
+.vuepress/dist
+.contentlayer
+
+# Serverless
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.vscode-test
+
+# Yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Deployment platforms
+.vercel/
+.netlify/
+.firebase/
+.firebaserc
+firebase.json
+deploy.sh
+.vercelignore
+
+# Cloud services
+supabase/
+.supabase/
+
+# Development tools
+.react-devtools
+public/mockServiceWorker.js
+.sentryclirc
+
+# Bundle analyzers
+bundle-analyzer-report.html
+webpack-bundle-analyzer-report.html
+
+# Local development
+.local
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+supabase-schema.sql
+
+# Sensitive files (but keep package files)
+*secret*
+*key*
+*token*
+!package-lock.json
+!yarn.lock
+!package.json
+.vercelignore
+
+.env.test
+.env.production

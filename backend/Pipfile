@@ -1,0 +1,30 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+python-multipart = "*"
+langchain = "*"
+langchain-community = "*"
+langchain-core = "*"
+langchain-openai = "*"
+langchain-tavily = "*"
+langchain-groq = "*"
+langgraph = "*"
+fastembed = "*"
+faiss-cpu = "*"
+flashrank = "*"
+pypdf = "*"
+python-docx = "*"
+python-dotenv = "*"
+pydantic = "*"
+numpy = "*"
+requests = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
